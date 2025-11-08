@@ -1,4 +1,4 @@
-use clap::Parser;
+use clap::{Parser, command, arg};
 
 /// Echo the given text to stdout
 #[derive(Parser, Debug)]
